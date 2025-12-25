@@ -1,0 +1,142 @@
+<resources>
+    <string name="app_name">PSPCL Load Calculator</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="third_fragment_label">Third Fragment</string>
+
+    <string name="next">Next</string>
+    <string name="previous">Back</string>
+    <string name="enter">Enter</string>
+
+    <string name="category_prompt">Choose Category </string>
+    <string-array name="category_array">
+        <item>Domestic </item>
+        <item>Non-Residential  </item>
+    </string-array>
+    <string name="light_points">Light Points</string>
+    <string name="fan_points">Fan Points</string>
+    <string name="wall_sockets">Wall Sockets</string>
+    <string name="power_sockets">Power Sockets</string>
+    <string name="load_calculator">PSPCL LOAD CALCULATOR</string>
+    <string name="_1000_watt">1000 Watt</string>
+    <string name="_6000_watt">6000 Watt</string>
+    <string name="_2500_watt">Actual or2500 Watt</string>
+    <string name="_750_watt">746 Watt</string>
+    <string name="your_bijli_company_board">Your Bijli Company /Board</string>
+    <string name="eg_10_12" translatable="false">10</string>
+    <string name="eg_5_8" translatable="false">5</string>
+    <string name="eg_2_3" translatable="false"> 3</string>
+    <string name="eg_3_5" translatable="false">5</string>
+    <string name="eg_2000" translatable="false">2000</string>
+    <string name="eg_0_5_1" translatable="false">eg 0.5,1</string>
+    <string name="enter_1">enter 1</string>
+    <string name="name_plate">name plate</string>
+    <string name="_3ph_powerSocket">3Ph-PowerSocket</string>
+    <string name="motor_hp">Motor HP</string>
+    <string name="check_your_load_here">Check Your Load Here</string>
+    <string name="any_other_watts">Any Other Watts</string>
+    <string name="_40watt">Actual or 40Watt</string>
+    <string name="_60_watt_fan">60 Watt</string>
+    <string name="kilowatt">KW</string>
+    <string name="standard_ac_watt" translatable="false">Standard AC Watt</string>
+    <string name="select_your_category1">Select Your Category</string>
+    <string name="your_bijli_company">Your Bijli Company</string>
+    <string name="dec" translatable="false">-</string>
+    <string name="inc" translatable="false">+</string>
+    <string name="fan_points1">Fan Points</string>
+
+    <string name="dec_lp">decrement light points</string>
+    <string name="dec_fp">Decrement fan points</string>
+    <string name="dec_ws" translatable="false">decrement wall sockets</string>
+    <string name="dec_ps">Decrement power sockets</string>
+    <string name="dec_3p" translatable="false">Decrement 3Ph Power Sockets</string>
+    <string name="dec_ac" translatable="false">Decrement AC</string>
+    <string name="dec_mp">Decrement Motor Load</string>
+    <string name="dec_ol">Decrement other load</string>
+    <string name="inc_mp" translatable="false">Increase Other Load</string>
+    <string name="inc_ol">Increment Other load</string>
+    <string name="inc_ac" translatable="false">Increase AC Load</string>
+    <string name="inc_3p" translatable="false">Increase 3PH  Load</string>
+    <string name="inc_lp">Increment Light Points</string>
+    <string name="inc_ws">Increment Wall Sockets</string>
+    <string name="inc_ps" translatable="false">Increment wall Sockets</string>
+    <string name="inc_fp" >Increment Fan Points</string>
+    <string name="reset">RESET</string>
+
+    <string name="_rs" translatable="false">Rs</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_5" translatable="false">5</string>
+    <string name="_6" translatable="false">6</string>
+    <string name="_8" translatable="false">8</string>
+    <string name="_60_watt_wall_socket">60 watt</string>
+    <string name="down_arrow">Down Arrow</string>
+    <string name="other_serv">Other Paid Services</string>
+    <string name="_slab1" translatable="false">Slab 1</string>
+    <string name="estimate">Estimate</string>
+    <string name="air_conditioner">Air Conditioner</string>
+
+    <string name="contact" translatable="false"> Powered By : Sneha Bains IIT Indore , With Special Thanks To  Er Surinder Bains Dy CE PSPCL And  Sh Mohan Lal AAO .Contact: Mail to snehabains04@gmail.com, Mob: 7986067504 ,www.bijlisolutions.in </string>
+
+
+    <string name="app_msg"><![CDATA[
+    The PSPCL Load Calculator has been designed to calculate the electric load of common resident home or shop owners as per PSPCL guidelines.\n\n
+    For confirmation of information, visit the pspcl website or nearest office.\n\n
+    To use this app, users must read the detailed
+    <a href="www.pspcl.in"><font color="#FF0000">"Terms and Conditions"</font></a>
+    and accept the checkbox.
+]]></string>
+
+    <string name="terms_title">Disclaimer </string>
+
+
+    <string name="terms">
+        **The PSPCL Load Calculator has been designed to calculate the  electric load of common resident home or shop owners as per PSPCL guidelines .\n\n
+
+        **For confirmation of the information the user must visit pspcl website or their nearest PSPCL office . \n\n We do not ask for any type of payment.\n\n
+
+        **To use this app users must read the detailed  Terms and Conditions and accept the same by checking the checkbox below.
+
+        **While we strive to provide accurate and up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the application or the information, products, services, or related graphics contained on the application for any purpose.\n\n
+
+        **No Warranties:** This application is provided "as is" without any warranties, express or implied,including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+        **Limitation of Liability:** In no event shall the developers of this application be liable for any damages, including but not limited to direct, indirect, incidental, consequential, or punitive damages, arising out of or in connection with the use of this application.**Accuracy of Information:** While we strive to provide accurate and up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the application or the information, products, services, or related graphics contained on the application for any purpose.
+
+        **External Links:** This application may contain links to external websites. We are not responsible for the content or privacy practices of these websites.\n\n
+
+        **User Responsibility:** Users are solely responsible for their use of this application and any consequences that may arise.\n\n
+
+        **Changes to Disclaimer:** We reserve the right to update this disclaimer at any time. Users are encouraged to review this disclaimer periodically for any changes.\n\n
+
+        **Governing Law:** This disclaimer shall be governed by and construed in accordance with the laws of INDIA.\n\n
+
+        **Contact Information:** If you have any questions or concerns about this disclaimer, please contact us at surinderbns@gmail.com.\n\n
+
+        **It is presumed that user have read these instructions carefully before using this app !.......\n\n
+
+
+    </string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="accept">Accept</string>
+    <string name="def_lp">40</string>
+    <string name="def_lpn">16</string>
+    <string name="def_fpn">10</string>
+    <string name="def_wsn" translatable="false">4</string>
+    <string name="def_psn" translatable="false">2</string>
+    <string name="def_hp" translatable="false">0.5</string>
+    <string name="def_acp" translatable="false">2500</string>
+    <string name="def_acn" translatable="false">1</string>
+    <string name="def_ldp" translatable="false">500</string>
+    <string name="def_ldn" translatable="false">0</string>
+    <string name="def_uc" translatable="false">1000</string>
+    <string name="def_bp" translatable="false">60</string>
+    <string name="def_cl" translatable="false">2</string>
+    <string name="mail">mail us</string>
+    <string name="_document">DOCUMENT</string>
+    <string name="app_icon">App ICON</string>
+
+</resources>

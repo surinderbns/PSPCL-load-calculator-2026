@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/button_second"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="90dp"
+            android:text="@string/next"
+            app:layout_constraintBottom_toTopOf="@+id/dec_lp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textview_third"
+            style="@style/style_input"
+            android:text="@string/category_prompt"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.02"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/button_second"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <Spinner
+            android:id="@+id/spn_lan"
+            style="@style/style_spinner"
+            android:entries="@array/category_array"
+            android:prompt="@string/category_prompt"
+            app:layout_constraintBottom_toBottomOf="@+id/textview_third"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.653"
+            app:layout_constraintStart_toEndOf="@+id/textview_third"
+            app:layout_constraintTop_toTopOf="@+id/textview_third"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/tv_lp"
+            style="@style/style_lc6"
+            android:layout_width="wrap_content"
+            android:minWidth="96dp"
+            android:text="@string/light_points"
+            app:drawableTopCompat="@drawable/bulb"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.004"
+            app:layout_constraintStart_toStartOf="@+id/textview_third"
+            app:layout_constraintTop_toBottomOf="@+id/textview_third"
+            app:layout_constraintVertical_bias="0.00" />
+
+        <EditText
+            android:id="@+id/ld_lp"
+            style="@style/style_et"
+            android:layout_width="96dp"
+            android:hint="@string/_40watt"
+            android:importantForAutofill="no"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_lp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.02"
+            app:layout_constraintStart_toEndOf="@+id/tv_lp"
+            app:layout_constraintTop_toTopOf="@+id/tv_lp" />
+
+        <Button
+            android:id="@+id/dec_lp"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_lp"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_lp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.02"
+            app:layout_constraintStart_toEndOf="@+id/ld_lp"
+            app:layout_constraintTop_toTopOf="@+id/ld_lp" />
+
+        <TextView
+            android:id="@+id/et_lp"
+            style="@style/style_et"
+
+            android:layout_width="wrap_content"
+            android:hint="@string/eg_10_12"
+            android:minWidth="60dp"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_lp"
+            app:layout_constraintEnd_toStartOf="@+id/inc_lp"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/dec_lp"
+            app:layout_constraintTop_toTopOf="@+id/dec_lp" />
+
+        <Button
+            android:id="@+id/inc_lp"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_lp"
+            app:layout_constraintBottom_toBottomOf="@+id/et_lp"
+            app:layout_constraintEnd_toEndOf="@+id/imageView"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toEndOf="@+id/ld_lp"
+            app:layout_constraintTop_toTopOf="@+id/et_lp" />
+
+        <TextView
+            android:id="@+id/tv_fp"
+            style="@style/style_lc6"
+            android:text="@string/fan_points"
+            app:drawableTopCompat="@drawable/fan"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_lp"
+            app:layout_constraintStart_toStartOf="@+id/tv_lp"
+            app:layout_constraintTop_toBottomOf="@id/containerLayout"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/ld_fp"
+            style="@style/style_tv"
+            android:text="@string/_60_watt_fan"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_fp"
+            app:layout_constraintEnd_toEndOf="@+id/ld_lp"
+            app:layout_constraintStart_toStartOf="@+id/ld_lp"
+            app:layout_constraintTop_toTopOf="@+id/tv_fp" />
+
+        <Button
+            android:id="@+id/dec_fp"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_fp"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_fp"
+            app:layout_constraintEnd_toEndOf="@+id/dec_lp"
+            app:layout_constraintStart_toStartOf="@+id/dec_lp"
+            app:layout_constraintTop_toTopOf="@+id/ld_fp" />
+
+        <TextView
+            android:id="@+id/et_fp"
+            style="@style/style_et"
+            android:autofillHints="10"
+            android:hint="@string/_8"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_fp"
+            app:layout_constraintEnd_toEndOf="@+id/et_lp"
+            app:layout_constraintStart_toStartOf="@+id/et_lp"
+            app:layout_constraintTop_toTopOf="@+id/dec_fp" />
+
+        <Button
+            android:id="@+id/inc_fp"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_fp"
+            app:layout_constraintBottom_toBottomOf="@+id/et_fp"
+            app:layout_constraintEnd_toEndOf="@+id/inc_lp"
+            app:layout_constraintStart_toStartOf="@+id/inc_lp"
+            app:layout_constraintTop_toTopOf="@+id/et_fp" />
+
+        <TextView
+            android:id="@+id/ld_ws"
+            style="@style/style_tv"
+            android:text="@string/_60_watt_wall_socket"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_ws"
+            app:layout_constraintEnd_toEndOf="@+id/ld_fp"
+            app:layout_constraintStart_toStartOf="@+id/ld_fp"
+            app:layout_constraintTop_toTopOf="@+id/tv_ws"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <TextView
+            android:id="@+id/tv_ws"
+            style="@style/style_lc6"
+            android:text="@string/wall_sockets"
+            app:drawableTopCompat="@drawable/wall_sock"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_fp"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_fp"
+            app:layout_constraintTop_toBottomOf="@+id/tv_fp"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <Button
+            android:id="@+id/dec_ws"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_ws"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_ws"
+            app:layout_constraintEnd_toEndOf="@+id/dec_fp"
+             app:layout_constraintStart_toStartOf="@+id/dec_fp"
+            app:layout_constraintTop_toTopOf="@+id/ld_ws" />
+
+        <TextView
+            android:id="@+id/et_ws"
+            style="@style/style_et"
+            android:autofillHints="10"
+            android:hint="@string/_6"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_ws"
+            app:layout_constraintEnd_toEndOf="@+id/et_fp"
+            app:layout_constraintStart_toStartOf="@+id/et_fp"
+            app:layout_constraintTop_toTopOf="@+id/dec_ws" />
+
+        <Button
+            android:id="@+id/inc_ws"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_ws"
+            app:layout_constraintBottom_toBottomOf="@+id/et_ws"
+            app:layout_constraintEnd_toEndOf="@+id/inc_fp"
+            app:layout_constraintStart_toStartOf="@+id/inc_fp"
+            app:layout_constraintTop_toTopOf="@+id/et_ws" />
+
+        <TextView
+            android:id="@+id/tv_ps"
+            style="@style/style_lc6"
+            android:text="@string/power_sockets"
+            app:drawableTopCompat="@drawable/pow_sock"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_ws"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_ws"
+            app:layout_constraintTop_toBottomOf="@+id/tv_ws"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/ld_ps"
+            style="@style/style_tv"
+            android:text="@string/_1000_watt"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_ps"
+            app:layout_constraintEnd_toEndOf="@+id/ld_ws"
+            app:layout_constraintStart_toStartOf="@+id/ld_ws"
+            app:layout_constraintTop_toTopOf="@+id/tv_ps"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <Button
+            android:id="@+id/dec_ps"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_ps"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_ps"
+            app:layout_constraintEnd_toEndOf="@+id/dec_ws"
+            app:layout_constraintStart_toStartOf="@+id/dec_ws"
+            app:layout_constraintTop_toTopOf="@+id/ld_ps" />
+
+        <TextView
+            android:id="@+id/et_ps"
+            style="@style/style_et"
+            android:autofillHints="3"
+            android:hint="@string/_5"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_ps"
+            app:layout_constraintEnd_toEndOf="@+id/et_ws"
+            app:layout_constraintStart_toStartOf="@+id/et_ws"
+            app:layout_constraintTop_toTopOf="@+id/dec_ps" />
+
+        <Button
+            android:id="@+id/inc_ps"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_ps"
+            app:layout_constraintBottom_toBottomOf="@+id/et_ps"
+            app:layout_constraintEnd_toEndOf="@+id/inc_ws"
+            app:layout_constraintStart_toStartOf="@+id/inc_ws"
+            app:layout_constraintTop_toTopOf="@+id/et_ps" />
+
+        <TextView
+            android:id="@+id/tv_ps2"
+            style="@style/style_lc6"
+            android:text="@string/_3ph_powerSocket"
+            app:drawableTopCompat="@drawable/tp_socket"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_ps"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_ps"
+            app:layout_constraintTop_toBottomOf="@+id/tv_ps"
+            app:layout_constraintVertical_bias="0.00" />
+
+        <TextView
+            android:id="@+id/ld_ps2"
+            style="@style/style_tv"
+            android:text="@string/_6000_watt"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_ps2"
+            app:layout_constraintEnd_toEndOf="@+id/ld_ps"
+            app:layout_constraintStart_toStartOf="@+id/ld_ps"
+            app:layout_constraintTop_toTopOf="@+id/tv_ps2"
+            app:layout_constraintVertical_bias="0.5" />
+
+
+        <Button
+            android:id="@+id/dec_ps2"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_3p"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_ps2"
+            app:layout_constraintEnd_toEndOf="@+id/dec_ps"
+            app:layout_constraintStart_toStartOf="@+id/dec_ps"
+            app:layout_constraintTop_toTopOf="@+id/ld_ps2" />
+
+        <TextView
+            android:id="@+id/et_ps2"
+            style="@style/style_et"
+            android:autofillHints="0"
+            android:hint="@string/eg_2_3"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_ps2"
+            app:layout_constraintEnd_toEndOf="@+id/et_ps"
+            app:layout_constraintStart_toStartOf="@+id/et_ps"
+            app:layout_constraintTop_toTopOf="@+id/dec_ps2" />
+
+        <Button
+            android:id="@+id/inc_ps2"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_3p"
+            app:layout_constraintBottom_toBottomOf="@+id/et_ps2"
+            app:layout_constraintEnd_toEndOf="@+id/inc_ps"
+            app:layout_constraintStart_toStartOf="@+id/inc_ps"
+            app:layout_constraintTop_toTopOf="@+id/et_ps2" />
+
+        <TextView
+            android:id="@+id/tv_ac"
+            style="@style/style_lc6"
+            android:text="@string/air_conditioner"
+            app:drawableTopCompat="@drawable/standard_ac"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_ps2"
+            app:layout_constraintHorizontal_bias="0.833"
+            app:layout_constraintStart_toStartOf="@+id/tv_ps2"
+            app:layout_constraintTop_toBottomOf="@+id/tv_ps2"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <EditText
+            android:id="@+id/ld_ac"
+            style="@style/style_et"
+            android:autofillHints="2500"
+            android:ems="10"
+            android:hint="@string/_2500_watt"
+            android:textColor="#26348A"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_ac"
+            app:layout_constraintEnd_toEndOf="@+id/ld_ps2"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/ld_ps2"
+            app:layout_constraintTop_toTopOf="@+id/tv_ac"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <Button
+            android:id="@+id/dec_ac"
+            style="@style/style_dec"
+
+            android:contentDescription="@string/dec_ac"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_ac"
+            app:layout_constraintEnd_toEndOf="@+id/dec_ps2"
+            app:layout_constraintStart_toStartOf="@+id/dec_ps2"
+            app:layout_constraintTop_toTopOf="@+id/ld_ac" />
+
+
+        <TextView
+            android:id="@+id/et_ac"
+            style="@style/style_et"
+            android:autofillHints="3"
+            android:hint="@string/_2"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_ac"
+            app:layout_constraintEnd_toEndOf="@+id/et_ps2"
+            app:layout_constraintStart_toStartOf="@+id/et_ps2"
+            app:layout_constraintTop_toTopOf="@+id/dec_ac" />
+
+        <Button
+            android:id="@+id/inc_ac"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_ac"
+            app:layout_constraintBottom_toBottomOf="@+id/et_ac"
+            app:layout_constraintEnd_toEndOf="@+id/inc_ps2"
+            app:layout_constraintStart_toStartOf="@+id/inc_ps2"
+            app:layout_constraintTop_toTopOf="@+id/et_ac" />
+
+        <TextView
+            android:id="@+id/tv_motor"
+            style="@style/style_lc6"
+            android:text="@string/motor_hp"
+            app:drawableTopCompat="@drawable/motor"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_ac"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_ac"
+            app:layout_constraintTop_toBottomOf="@+id/tv_ac"
+            app:layout_constraintVertical_bias="0.00" />
+
+        <TextView
+            android:id="@+id/ld_motor"
+            style="@style/style_tv"
+            android:text="@string/_750_watt"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_motor"
+            app:layout_constraintEnd_toEndOf="@+id/ld_ac"
+            app:layout_constraintStart_toStartOf="@+id/ld_ac"
+            app:layout_constraintTop_toTopOf="@+id/tv_motor"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <Button
+            android:id="@+id/dec_motor"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_mp"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_motor"
+            app:layout_constraintEnd_toEndOf="@+id/dec_ac"
+            app:layout_constraintStart_toStartOf="@+id/dec_ac"
+            app:layout_constraintTop_toTopOf="@+id/ld_motor" />
+
+        <TextView
+            android:id="@+id/et_motor"
+            style="@style/style_et"
+            android:autofillHints="0.5"
+            android:hint="@string/eg_0_5_1"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_motor"
+            app:layout_constraintEnd_toEndOf="@+id/et_ac"
+            app:layout_constraintStart_toStartOf="@+id/et_ac"
+            app:layout_constraintTop_toTopOf="@+id/dec_motor" />
+
+
+        <Button
+            android:id="@+id/inc_motor"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_mp"
+            app:layout_constraintBottom_toBottomOf="@+id/et_motor"
+            app:layout_constraintEnd_toEndOf="@+id/inc_ac"
+            app:layout_constraintStart_toStartOf="@+id/inc_ac"
+            app:layout_constraintTop_toTopOf="@+id/et_motor" />
+
+        <TextView
+            android:id="@+id/tv_load1"
+            style="@style/style_lc6"
+            android:text="@string/any_other_watts"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_motor"
+            app:layout_constraintStart_toStartOf="@+id/tv_motor"
+            app:layout_constraintTop_toBottomOf="@+id/tv_motor"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <EditText
+            android:id="@+id/ld_load1"
+            style="@style/style_et"
+            android:autofillHints="@string/_1000_watt"
+            android:ems="10"
+            android:hint="@string/name_plate"
+            android:inputType="number|numberDecimal"
+            android:textColor="#26348A"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_load1"
+            app:layout_constraintEnd_toEndOf="@+id/ld_motor"
+            app:layout_constraintStart_toStartOf="@+id/ld_motor"
+            app:layout_constraintTop_toTopOf="@+id/tv_load1"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <Button
+            android:id="@+id/dec_load1"
+            style="@style/style_dec"
+            android:contentDescription="@string/dec_ol"
+            app:layout_constraintBottom_toBottomOf="@+id/ld_load1"
+            app:layout_constraintEnd_toEndOf="@+id/dec_motor"
+            app:layout_constraintStart_toStartOf="@+id/dec_motor"
+            app:layout_constraintTop_toTopOf="@+id/ld_load1" />
+
+        <TextView
+            android:id="@+id/et_load1"
+            style="@style/style_et"
+            android:autofillHints=""
+            android:hint="@string/enter_1"
+            app:layout_constraintBottom_toBottomOf="@+id/dec_load1"
+            app:layout_constraintEnd_toEndOf="@+id/et_motor"
+            app:layout_constraintStart_toStartOf="@+id/et_motor"
+            app:layout_constraintTop_toTopOf="@+id/dec_load1" />
+
+        <Button
+            android:id="@+id/inc_load1"
+            style="@style/style_inc"
+            android:contentDescription="@string/inc_ol"
+            app:layout_constraintBottom_toBottomOf="@+id/et_load1"
+            app:layout_constraintEnd_toEndOf="@+id/inc_motor"
+            app:layout_constraintStart_toStartOf="@+id/inc_motor"
+            app:layout_constraintTop_toTopOf="@+id/et_load1" />
+
+        <Button
+            android:id="@+id/btn_estimate"
+            style="@style/style_button_bc"
+            android:text="@string/estimate"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/inc_load1"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/ld_load1"
+            app:layout_constraintTop_toBottomOf="@+id/tv_load1"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/tv_total_load"
+            style="@style/style_output"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="32dp"
+            android:ems="10"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/btn_estimate"
+            app:layout_constraintHorizontal_bias="0.046"
+            app:layout_constraintStart_toStartOf="@+id/tv_load1"
+            app:layout_constraintTop_toBottomOf="@+id/btn_estimate"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/tv_kw"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="#F8A5131F"
+            android:gravity="center"
+            android:paddingStart="3dp"
+            android:paddingEnd="3dp"
+            android:text="@string/kilowatt"
+            android:textColor="#ffffffff"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_total_load"
+            app:layout_constraintEnd_toEndOf="@+id/btn_estimate"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/tv_total_load"
+            app:layout_constraintTop_toTopOf="@+id/tv_total_load"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <Button
+            android:id="@+id/btn_reset_lc"
+            style="@style/style_button_bc"
+            android:text="@string/reset"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_kw"
+            app:layout_constraintEnd_toEndOf="@+id/inc_load1"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toEndOf="@+id/tv_kw"
+            app:layout_constraintTop_toTopOf="@+id/tv_kw" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="48dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="@color/LightPink"
+
+            android:contentDescription="@string/down_arrow"
+            app:layout_constraintBottom_toBottomOf="@+id/spn_lan"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/spn_lan"
+            app:layout_constraintTop_toTopOf="@+id/spn_lan"
+            app:srcCompat="@drawable/baseline_arrow_drop_down_24" />
+
+        <com.google.android.gms.ads.AdView
+            xmlns:ads="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            ads:adSize="BANNER"
+            ads:adUnitId="ca-app-pub-3940256099942544/9214589741"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_total_load"
+            app:layout_constraintVertical_bias="1.0" />
+
+        <Button
+            android:id="@+id/insertButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Insert"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/inc_lp"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/tv_lp"
+            app:layout_constraintTop_toBottomOf="@+id/ld_lp"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <LinearLayout
+            android:id="@+id/containerLayout"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/inc_lp"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_lp"
+            app:layout_constraintTop_toBottomOf="@+id/insertButton"
+            app:layout_constraintVertical_bias="0.0">
+
+        </LinearLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

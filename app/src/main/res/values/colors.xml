@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="Green">#4CAF50</color>
+    <color name="Red">#FAA60303</color>
+    <color name="Purple">#9C27B0</color>
+    <color name="Teal">#008080 </color>
+    <color name="Pink">#F17CDE</color>
+    <color name="LightPink">#ECE4E7</color>
+    <color name="Orange">#FF8F00</color>
+    <color name="DeepPurple">#673AB7 </color>
+    <color name="Lime">#81A11B</color>
+    <color name="LightRed">#ABEF988C</color>
+    <color name="Beige">#F5F5DC</color>
+    <color name="DarkBrown">#5C4033</color>
+    <color name="White">#FFFFFF</color>
+    <color name="Test2">#FAFAFA</color>
+</resources>

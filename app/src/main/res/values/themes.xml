@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PSPCLLoadCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/design_default_color_primary_dark</item>
+        <item name="colorButtonNormal">@color/Pink</item>
+        <item name="colorOnPrimary">@color/White</item>
+    </style>
+
+    <style name="Theme.PSPCLLoadCalculator" parent="Base.Theme.PSPCLLoadCalculator" />
+</resources>
